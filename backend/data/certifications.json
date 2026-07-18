@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "NGO DARPAN Registration",
+    "subtitle": "Unique ID: UP/2016/0142857",
+    "description": "Official registration certificate from the NITI Aayog NGO DARPAN portal, recognizing Boond Foundation as a registered non-governmental organization.",
+    "type": "registration",
+    "issuedBy": "NITI Aayog, Government of India",
+    "issuedDate": "2016-04-15",
+    "validUntil": "Lifetime",
+    "color": "#1B6CA8",
+    "icon": "🏛️"
+  },
+  {
+    "id": 2,
+    "title": "ISO 9001:2015 Certification",
+    "subtitle": "Quality Management System",
+    "description": "International Organization for Standardization certification for Quality Management Systems, ensuring our operations follow internationally recognized standards.",
+    "type": "iso",
+    "issuedBy": "Bureau Veritas Certification India Pvt. Ltd.",
+    "issuedDate": "2020-08-01",
+    "validUntil": "2023-07-31",
+    "color": "#2ECC71",
+    "icon": "🌐"
+  },
+  {
+    "id": 3,
+    "title": "12A Tax Exemption",
+    "subtitle": "Income Tax Act 1961",
+    "description": "Certificate under Section 12A of the Income Tax Act, 1961, granting exemption from income tax on the organization's activities.",
+    "type": "tax",
+    "issuedBy": "Income Tax Department, Government of India",
+    "issuedDate": "2017-06-20",
+    "validUntil": "Permanent",
+    "color": "#9B59B6",
+    "icon": "📋"
+  },
+  {
+    "id": 4,
+    "title": "80G Tax Benefit Certificate",
+    "subtitle": "Donors get 50% tax deduction",
+    "description": "Certificate under Section 80G of the Income Tax Act enabling donors to claim 50% tax deductions on their contributions to Boond Foundation.",
+    "type": "tax",
+    "issuedBy": "Income Tax Department, Government of India",
+    "issuedDate": "2017-06-20",
+    "validUntil": "Permanent",
+    "color": "#E67E22",
+    "icon": "💰"
+  },
+  {
+    "id": 5,
+    "title": "Trust Registration Certificate",
+    "subtitle": "Registration No. 1425/2016",
+    "description": "Official trust deed registration certificate from the Registrar of Trusts, Uttar Pradesh, establishing Boond Foundation Trust.",
+    "type": "registration",
+    "issuedBy": "Registrar of Trusts, Uttar Pradesh",
+    "issuedDate": "2016-02-10",
+    "validUntil": "Lifetime",
+    "color": "#1B6CA8",
+    "icon": "📜"
+  },
+  {
+    "id": 6,
+    "title": "CSR Empanelment Certificate",
+    "subtitle": "Corporate Social Responsibility",
+    "description": "Empanelment with Ministry of Corporate Affairs for receiving CSR funds from corporations under Schedule VII of the Companies Act 2013.",
+    "type": "csr",
+    "issuedBy": "Ministry of Corporate Affairs, GoI",
+    "issuedDate": "2019-03-01",
+    "validUntil": "Lifetime",
+    "color": "#E74C3C",
+    "icon": "🤝"
+  }
+]

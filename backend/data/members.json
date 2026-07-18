@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Rajesh Kumar Sharma",
+    "role": "Founder & Chairman",
+    "category": "trustee",
+    "bio": "A visionary social entrepreneur with over 20 years of experience in community development. Dr. Sharma founded Boond Foundation with the dream of transforming lives in rural Meerut.",
+    "photo": null,
+    "email": "chairman@boondfoundation.org",
+    "specialization": "Community Development & Policy"
+  },
+  {
+    "id": 2,
+    "name": "Priya Sharma",
+    "role": "Executive Director",
+    "category": "trustee",
+    "bio": "With a Master's in Social Work from Delhi University, Priya leads all on-ground operations of the foundation, overseeing education and health programs.",
+    "photo": null,
+    "email": "director@boondfoundation.org",
+    "specialization": "Social Work & Program Management"
+  },
+  {
+    "id": 3,
+    "name": "Amit Verma",
+    "role": "Trustee & Legal Advisor",
+    "category": "trustee",
+    "bio": "Senior advocate with expertise in NGO law and governance. Ensures Boond Foundation maintains the highest standards of legal compliance and transparency.",
+    "photo": null,
+    "email": "legal@boondfoundation.org",
+    "specialization": "Legal & Compliance"
+  },
+  {
+    "id": 4,
+    "name": "Sunita Agarwal",
+    "role": "Head of Education Programs",
+    "category": "team",
+    "bio": "Former school principal who now designs and implements literacy programs for underprivileged children across 45+ villages in the Meerut region.",
+    "photo": null,
+    "email": "education@boondfoundation.org",
+    "specialization": "Primary Education & Literacy"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Rakesh Pandey",
+    "role": "Head of Health Initiatives",
+    "category": "team",
+    "bio": "MBBS doctor who volunteers his time to run free medical camps and health awareness sessions in rural communities around Meerut.",
+    "photo": null,
+    "email": "health@boondfoundation.org",
+    "specialization": "Public Health & Medicine"
+  },
+  {
+    "id": 6,
+    "name": "Neha Gupta",
+    "role": "Women Empowerment Lead",
+    "category": "team",
+    "bio": "Passionate advocate for women's rights and self-reliance. Neha runs skill development workshops and micro-finance support programs for women.",
+    "photo": null,
+    "email": "women@boondfoundation.org",
+    "specialization": "Women Empowerment & Skill Dev"
+  },
+  {
+    "id": 7,
+    "name": "Vikram Singh",
+    "role": "Environment Program Coordinator",
+    "category": "team",
+    "bio": "Environmental engineer leading tree plantation drives, water conservation projects, and clean energy initiatives across the region.",
+    "photo": null,
+    "email": "environment@boondfoundation.org",
+    "specialization": "Environmental Conservation"
+  },
+  {
+    "id": 8,
+    "name": "Meenakshi Rao",
+    "role": "Fundraising & Communications",
+    "category": "team",
+    "bio": "Digital marketing expert who manages the foundation's outreach, fundraising campaigns, and brand communications.",
+    "photo": null,
+    "email": "communications@boondfoundation.org",
+    "specialization": "Fundraising & Digital Strategy"
+  }
+]
