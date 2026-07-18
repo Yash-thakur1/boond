@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Free Education Drive",
+    "category": "Education",
+    "description": "Distributing books, stationery, and school supplies to underprivileged children in rural villages.",
+    "color": "#3498DB"
+  },
+  {
+    "id": 2,
+    "title": "Medical Camp",
+    "category": "Health",
+    "description": "Free health checkups and medicines provided to 500+ patients in remote areas.",
+    "color": "#E74C3C"
+  },
+  {
+    "id": 3,
+    "title": "Tree Plantation Drive",
+    "category": "Environment",
+    "description": "Plantation of 5000 saplings across Meerut district to combat deforestation.",
+    "color": "#2ECC71"
+  },
+  {
+    "id": 4,
+    "title": "Women Skill Development",
+    "category": "Empowerment",
+    "description": "Vocational training for women in tailoring, handicrafts, and digital literacy.",
+    "color": "#9B59B6"
+  },
+  {
+    "id": 5,
+    "title": "Food Distribution",
+    "category": "Relief",
+    "description": "Monthly food distribution drives supporting 1000+ families in need.",
+    "color": "#F39C12"
+  },
+  {
+    "id": 6,
+    "title": "Clean Water Initiative",
+    "category": "Environment",
+    "description": "Installation of water purification systems in schools and public spaces.",
+    "color": "#1ABC9C"
+  }
+]

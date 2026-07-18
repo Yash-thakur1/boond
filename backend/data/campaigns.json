@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Project Shiksha 2024",
+    "description": "Providing quality education materials, scholarships, and digital devices to 500 students from economically weaker sections across 10 villages in Meerut district.",
+    "category": "Education",
+    "status": "ongoing",
+    "raised": 280000,
+    "goal": 500000,
+    "beneficiaries": 500,
+    "location": "Meerut Rural, UP",
+    "startDate": "2024-01-01",
+    "color": "#3498DB",
+    "icon": "📚"
+  },
+  {
+    "id": 2,
+    "title": "Swasth Bharat Health Camp",
+    "description": "Monthly free medical camps providing consultation, medicines, and health awareness sessions to rural communities who lack access to healthcare.",
+    "category": "Health",
+    "status": "ongoing",
+    "raised": 150000,
+    "goal": 300000,
+    "beneficiaries": 2000,
+    "location": "Meerut & Hapur Districts",
+    "startDate": "2023-06-01",
+    "color": "#E74C3C",
+    "icon": "🏥"
+  },
+  {
+    "id": 3,
+    "title": "Aakar — Women Empowerment",
+    "description": "Skill development program teaching tailoring, embroidery, and digital literacy to empower women towards financial independence.",
+    "category": "Empowerment",
+    "status": "ongoing",
+    "raised": 180000,
+    "goal": 250000,
+    "beneficiaries": 200,
+    "location": "Meerut City",
+    "startDate": "2023-09-01",
+    "color": "#9B59B6",
+    "icon": "👩‍🎓"
+  },
+  {
+    "id": 4,
+    "title": "Hariyali Tree Plantation Drive",
+    "description": "Large-scale plantation of 10,000 native trees across public spaces, schools, and roadsides in Meerut to combat climate change.",
+    "category": "Environment",
+    "status": "completed",
+    "raised": 120000,
+    "goal": 100000,
+    "beneficiaries": 5000,
+    "location": "Meerut District",
+    "startDate": "2023-07-15",
+    "color": "#27AE60",
+    "icon": "🌳"
+  }
+]

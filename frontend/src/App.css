@@ -1,0 +1,4 @@
+/* App.css - App-level layout styles */
+.page-wrapper {
+  min-height: calc(100vh - var(--navbar-height));
+}
